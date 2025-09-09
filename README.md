@@ -12,7 +12,7 @@ A simple React-based URL shortener built with Vite. Enter a long URL, generate a
 ## Installation
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/Mukulpandey1612/2201640130074.git
 cd my-frontend
 npm install
 npm run dev
